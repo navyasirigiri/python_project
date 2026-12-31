@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Python Beginner Project
 
@@ -146,3 +147,7 @@ Replace `filename.py` with the actual Python file name.
 
 ## 7. Conclusion
 
+=======
+# python_project
+This is my first repository for my first website.
+>>>>>>> aab801faec2c2af158cc3b060d433486f2242ed2
